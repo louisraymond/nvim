@@ -28,4 +28,5 @@ end
 vim.opt.rtp:prepend(lazypath)
 
 -- Setup lazy
-require("lazy").setup("plugins")
+local plugins = require("plugins.plugins")
+require("lazy").setup(plugins)

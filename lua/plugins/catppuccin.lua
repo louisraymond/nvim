@@ -1,10 +1,11 @@
-local config = require("plugins.config")
-
 return {
   {
     "catppuccin/nvim",
     name = "catppuccin",
     priority = 1000,
-    config = config.catppuccin,
+    config = function()
+      vim.g.catppuccin_flavour = "mocha"
+      vim.cmd.colorscheme("catppuccin")
+    end,
   },
 }
