@@ -5,7 +5,7 @@ return {
     lazy = false,
 
     opts = {
-      ensure_installed = { "bash", "lua", "markdown", "vim", "vimdoc" },
+      ensure_installed = { "bash", "lua", "markdown", "markdown_inline", "vim", "vimdoc", "yaml" },
       auto_install = true,
       highlight = {
         enable = true,

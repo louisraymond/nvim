@@ -1,0 +1,6 @@
+WRN 2025-11-27T18:32:56.394 ?.13515    server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.13515.0
+WRN 2025-11-27T18:34:38.927 ?.13574    server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.13574.0
+WRN 2025-11-27T18:34:55.020 ?.13593    server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.13593.0
+WRN 2025-11-27T18:35:18.481 ?.13608    server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.13608.0
+WRN 2025-11-27T18:48:51.430 ?.13860    server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.13860.0
+WRN 2025-11-28T10:26:12.357 ?.8276     server_start:199: Failed to start server: operation not permitted: /mnt/wslg/runtime-dir/nvim.8276.0
