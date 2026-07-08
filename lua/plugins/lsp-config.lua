@@ -26,16 +26,18 @@
     config = function()
       local capabilities = require("cmp_nvim_lsp").default_capabilities()
 
-      -- buffer-local keymaps for all LSPs
+      -- buffer-local keymaps for all LSPs. The desc is what the <leader>?
+      -- cheatsheet shows for these rows; without it the picker falls back to the
+      -- callback's source location, which reads as noise.
       local function on_attach(_, bufnr)
-        local map = function(mode, lhs, rhs)
-          vim.keymap.set(mode, lhs, rhs, { buffer = bufnr })
+        local map = function(mode, lhs, rhs, desc)
+          vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, desc = desc })
         end
 
-        map("n", "K", vim.lsp.buf.hover)
-        map("n", "<leader>gd", vim.lsp.buf.definition)
-        map("n", "<leader>gr", vim.lsp.buf.references)
-        map("n", "<leader>ca", vim.lsp.buf.code_action)
+        map("n", "K", vim.lsp.buf.hover, "LSP: hover docs")
+        map("n", "<leader>gd", vim.lsp.buf.definition, "LSP: go to definition")
+        map("n", "<leader>gr", vim.lsp.buf.references, "LSP: references")
+        map("n", "<leader>ca", vim.lsp.buf.code_action, "LSP: code action")
       end
 
       -- per-server extra config
